@@ -1,0 +1,6 @@
+temuan,aturan,train,val
+Bromo berlabel kuliner,caption ID/EN memuat 'bromo' DAN category == 'kuliner',12,1
+Kandidat makanan berlabel non-kuliner (heuristik),caption ID memuat kata makanan (daftar MAKANAN) DAN category != 'kuliner'; presisi belum diukur,168,21
+caption_id berbahasa Jawa,native_lang memuat 'Javanese',7,3
+caption_id sama dengan caption_en,norm(caption_id) == norm(caption_en),9,2
+Jumlah sampel ATTRIBUTION.md vs train+val,ATTRIBUTION.md = 2763; train+val = 2347; selisih 416 (kemungkinan test set privat; tidak diakses),2072,275

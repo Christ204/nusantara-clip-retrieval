@@ -1,0 +1,22 @@
+split,negara,baris,persen_baris
+train,Indonesia,2072,100.0
+train,Malaysia,53,2.6
+train,Singapore,35,1.7
+train,Thailand,16,0.8
+train,Brunei,9,0.4
+train,Vietnam,5,0.2
+train,Philippines,5,0.2
+train,Cambodia,3,0.1
+train,East Timor,2,0.1
+train,Laos,1,0.0
+train,Myanmar,1,0.0
+train,(hanya Indonesia),2010,97.0
+train,(lebih dari satu negara),62,3.0
+val,Indonesia,275,100.0
+val,Thailand,3,1.1
+val,Malaysia,3,1.1
+val,Singapore,3,1.1
+val,Brunei,1,0.4
+val,Myanmar,1,0.4
+val,(hanya Indonesia),270,98.2
+val,(lebih dari satu negara),5,1.8

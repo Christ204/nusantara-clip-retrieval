@@ -1,0 +1,12 @@
+,train,val
+baris,2072.0,275.0
+gambar_duplikat_dalam_split,0.0,0.0
+gambar_sama_dgn_split_lain,0.0,0.0
+caption_ID_berulang_dalam_split (baris),86.0,2.0
+caption_ID_berulang_persis (kelebihan),47.0,1.0
+caption_ID_berulang_setelah_normalisasi (kelebihan),49.0,1.0
+caption_ID_sama_dgn_split_lain (baris),18.0,11.0
+caption_EN_sama_dgn_split_lain (baris),19.0,11.0
+kata_per_caption_ID (median),11.0,10.0
+kata_per_caption_EN (median),12.0,11.0
+hanya_loc_Indonesia (%),97.0,98.2
