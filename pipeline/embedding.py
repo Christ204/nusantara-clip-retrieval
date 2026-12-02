@@ -39,7 +39,7 @@ def encode_teks(model, teks):
                         normalize_embeddings=True, show_progress_bar=False)
 
 # membuat satu identitas utk semua data yang diproses supaya jika ada data baru, cache lama tidak digunakan karena ada perubahan data
-def kunci_split(d: pd.DataFrame) -> np.ndarray:
+def kunci_split(d: pd.DataFrame) -> str:
     return hashlib.md5("|".join(d["image_id"]).encode()).hexdigest()[:8] 
 
 # membuat path cache berdasarkan identitas tersebut, jenis embedding dan model 
