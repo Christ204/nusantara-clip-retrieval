@@ -44,3 +44,20 @@ def evaluasi(E, Ti, Te, d):
                           **m})
             peringkat[(nama, mode)] = r
     return pd.DataFrame(tabel), peringkat
+
+# Nilai per query dari peringkat (mode ketat, 1 jawaban benar): R@k = [rank<=k]; AP@10 = 1/rank bila rank<=10.
+def nilai(r, metrik_):
+    if metrik_.startswith("mAP"):
+        return np.where(r <= K_MAP, 1.0 / r, 0.0)
+    return (r <= int(metrik_.split("@")[1])).astype(float)
+
+# melihat seberapa besar ketidakpastian hasil pengukuran (indo mendekati inggris)
+# selisih besar = menunjukkan seberapa jauh performa teks indo dari teks Inggris
+# Lebar interval = menunjukkan seberapa besar ketidakpastian estimasi selisih tersebut
+def bootstrap_selisih(r_en, r_id, metrik_, n_boot=2000, seed=SEED):
+    rng = np.random.default_rng(seed)
+    he = nilai(r_en, metrik_)
+    hi = nilai(r_id, metrik_)
+    idx = rng.integers(0, len(he), size=(n_boot, len(he))) # resampel query dengan pengembalian
+    d = he[idx].mean(axis=1) - hi[idx].mean(axis=1)
+    return he.mean(), hi.mean(), np.percentile(d, [2.5, 97.5])
