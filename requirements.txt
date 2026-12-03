@@ -1,11 +1,13 @@
-# Lingkungan tempat hasil resmi dihitung: Linux x86_64, Python 3.14.4, CPU.
-# Versi yang dikunci di bawah berasal dari metadata run resmi.
+# Lingkungan yang dipakai: Linux x86_64, Python 3.14.4.
+# Hasil asli dihitung di CPU; repo ini juga diuji di GPU (CUDA) dengan metrik identik.
 torch==2.13.0
 sentence-transformers==6.3.0
 numpy==2.5.2
 pandas==3.0.5
+pillow==12.3.0
+matplotlib==3.11.1
 
-# Belum dikunci (versinya dicek dulu dari lingkungan nyata sebelum tag m1):
-pillow
-matplotlib
-jupyter
+# untuk menjalankan notebook
+jupyterlab==4.6.3
+ipykernel==7.3.0
+ipywidgets==8.1.9

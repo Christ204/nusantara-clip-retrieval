@@ -10,7 +10,7 @@ Given a photo from Indonesian culture (food, dance, architecture, textiles, …)
 
 | Stage | Notebook | Description | Status |
 |---|---|---|---|
-| M1: Baseline | `notebooks/m1_baseline.ipynb` | Frozen CLIP encoders, 4 retrieval directions, Recall@K / mAP@10, language gap | in progress |
+| M1: Baseline | `notebooks/m1_baseline.ipynb` | Frozen CLIP encoders, 4 retrieval directions, Recall@K / mAP@10, language gap | done |
 | M2: Adapter | `notebooks/m2_adapter.ipynb` | Small trainable adapter on the Indonesian text side | planned |
 | M3: Hard cases | `notebooks/m3_kasus_sulit.ipynb` | Negation, relations, attributes, cultural markers | planned |
 | M4: Evaluation | `notebooks/m4_protokol.ipynb` | Evaluation protocol and reproduction script | planned |
@@ -31,13 +31,22 @@ Given a photo from Indonesian culture (food, dance, architecture, textiles, …)
 
 ```
 nusantara-clip-retrieval/
-├── pipeline/           # shared code: config, data, embedding, metrics
-├── notebooks/          # one notebook per stage
-├── results/            # result tables per stage
-├── docs/               # write-ups, study notes, decision log
+├── pipeline/                 # shared code, reused by every stage
+│   ├── config.py             #   paths, seed, models, device
+│   ├── data.py               #   data loading + train/val leakage checks
+│   ├── embedding.py          #   frozen encoders + .npy embedding cache
+│   └── metrics.py            #   Recall@K, mAP@10 (pessimistic ties), bootstrap CI
+├── notebooks/
+│   └── m1_baseline.ipynb     # M1: audit, embeddings, results, examples, diagnostic, verification
+├── results/
+│   └── m1/                   # aggregate tables: metrics, language gap, audit, run metadata
+├── docs/
+│   └── keputusan.md          # decision log with reasons (Indonesian)
 ├── requirements.txt
 └── README.md
 ```
+
+Not in the repository: the dataset (`data/`, a symlink), the embedding cache (`cache/`), and result files that contain dataset captions.
 
 ## Setup
 
@@ -53,7 +62,26 @@ Then open the notebooks from the repository root. Encoders are downloaded from H
 
 ## Results
 
-*Added per stage.*
+### M1: Baseline (frozen encoders, no training)
+
+Validation split (275 pairs), strict mode (only the original pair counts as correct), seed 0.
+
+| Direction | R@1 | R@5 | R@10 | mAP@10 |
+|---|---|---|---|---|
+| image → ID text | 0.2145 | 0.3745 | 0.5055 | 0.2924 |
+| image → EN text | 0.4400 | 0.7127 | 0.8327 | 0.5558 |
+| ID text → image | 0.1964 | 0.4182 | 0.5055 | 0.2830 |
+| EN text → image | 0.3818 | 0.6727 | 0.7709 | 0.5073 |
+
+Random guessing gives R@1 = 1/275 ≈ 0.0036.
+
+**Language gap (EN − ID, R@1, paired bootstrap 2000×, 95% CI):** image → text 0.2255 [0.1636, 0.2873]; text → image 0.1855 [0.1309, 0.2400]. Neither interval contains zero.
+
+**Diagnostic (R@1, image → text):** CLIP + EN 0.4400 → multilingual encoder + EN 0.2982 → multilingual encoder + ID 0.2145. Swapping the encoder costs more than swapping the language at R@1 and mAP@10; at R@10 the language effect is about as large. Single deterministic run, no CI.
+
+**Reproducibility:** the original results were computed on CPU. Re-running this notebook on a GPU (RTX 4050 Laptop) gives embeddings that differ by about 1e-6, but every ranking, metric and confidence interval is identical. Full run from an empty cache: 111.6 s on CPU, 30.7 s on GPU.
+
+Tables: `results/m1/`.
 
 ## Background
 
@@ -69,4 +97,4 @@ Encoders: OpenAI CLIP ViT-B/32 and `clip-ViT-B-32-multilingual-v1`, via sentence
 
 ## Ringkasan
 
-Proyek ini membangun sistem **pencarian gambar ↔ teks** untuk konten budaya Indonesia dalam bahasa Indonesia dan Inggris. Encoder CLIP dipakai dalam keadaan beku. Fokus utamanya adalah ***language gap***: seberapa tertinggal pencarian dengan bahasa Indonesia dibanding bahasa Inggris, dan bagaimana cara menutupnya. Catatan belajar ada di `docs/belajar/`, dan alasan tiap keputusan ada di `docs/keputusan.md`.
+Proyek ini membangun sistem **pencarian gambar ↔ teks** untuk konten budaya Indonesia dalam bahasa Indonesia dan Inggris. Encoder CLIP dipakai dalam keadaan beku. Fokus utamanya adalah ***language gap***: seberapa tertinggal pencarian dengan bahasa Indonesia dibanding bahasa Inggris, dan bagaimana cara menutupnya. Alasan tiap keputusan ada di `docs/keputusan.md`.

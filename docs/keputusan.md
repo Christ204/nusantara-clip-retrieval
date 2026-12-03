@@ -10,7 +10,9 @@ Catatan keputusan penting beserta alasannya.
 | Path relatif terhadap repo (`data/`, `cache/`); dataset dihubungkan dengan symlink `data` | Bisa dijalankan di komputer lain tanpa mengedit kode, dan tidak ada path pribadi di repo |
 | Perangkat dipilih otomatis (GPU bila ada, selain itu CPU) | Lebih cepat di laptop sendiri, tetap bisa jalan tanpa GPU |
 | Dataset, cache `.npy`, bobot model, dan kredensial tidak di-commit | Dataset bukan milik saya; cache dan bobot bisa dibuat ulang |
-| Hasil yang memuat caption atau gambar dataset tidak di-commit; hanya tabel ringkas | Menjaga repo tetap ringan dan tidak menyebarkan ulang isi dataset |
+| Berkas hasil yang memuat caption atau gambar dataset (per query, contoh query, PNG) tidak di-commit; hanya tabel ringkas | Menjaga repo tetap ringan dan tidak menyebarkan ulang isi dataset |
+| Contoh query dan contoh gagal tetap **ditampilkan di notebook** (caption dan gambar), dengan atribusi CC BY-SA 4.0 di judul notebook dan di setiap gambar | Inti analisis kualitatif harus terlihat; lisensi dataset mengizinkannya asal diberi atribusi |
+| Notebook final dijalankan dengan `jupyter nbconvert --execute` dari cache kosong | Nomor eksekusi berurutan, tidak ada sisa sesi, dan waktu run dari nol tercatat |
 
 ## M1: Baseline
 
@@ -27,3 +29,6 @@ Catatan keputusan penting beserta alasannya.
 | 10 contoh query diambil acak dari train (seed 0) | Validation tidak dipakai memilih apa pun; contoh tidak dipilih-pilih |
 | Contoh gagal dipilih dengan aturan tetap: 2 kegagalan terdekat ke peringkat 1, ditambah 1 terparah | Supaya contoh tidak dipilih secara manual |
 | Diagnostik: caption EN juga di-encode dengan encoder multibahasa | Memisahkan efek encoder dari efek bahasa dalam language gap |
+| Contoh query memakai `argsort` stabil, bukan seri pesimis | Mengikuti kode asli; bagian ini ilustrasi, bukan angka resmi, dan seri persis di galeri 2072 gambar praktis tidak terjadi |
+| Sel verifikasi di akhir notebook membandingkan hasil dengan angka asli dan **melaporkan** selisihnya, tidak menghentikan notebook | Run di GPU boleh berbeda di digit akhir; perbedaan dicatat, bukan disembunyikan. Hasil: identik (selisih 0) |
+| Cache tidak mencatat perangkat; saat ganti CPU ↔ GPU, folder `cache/` dihapus dulu | Kalau tidak, cache dari perangkat lama terbaca dan encoder tidak dijalankan di perangkat baru |
