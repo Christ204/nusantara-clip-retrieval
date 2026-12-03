@@ -1,0 +1,30 @@
+{
+  "seed": 0,
+  "perangkat": "cuda",
+  "thread_cpu": 14,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "cpu": "x86_64",
+  "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "torch": "2.13.0+cu132",
+  "sentence_transformers": "6.3.0",
+  "model_gambar": "sentence-transformers/clip-ViT-B-32",
+  "model_teks_en": "sentence-transformers/clip-ViT-B-32",
+  "model_teks_id": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+  "n_train": 2072,
+  "n_val": 275,
+  "batch_gambar": 32,
+  "batch_teks": 64,
+  "seri_skor": "pesimis",
+  "embedding_dari_cache": false,
+  "waktu_hitung_embedding_detik": {
+    "train_d61006e8__gambar__clip-ViT-B-32.npy": 17.4,
+    "train_d61006e8__teks_id__clip-ViT-B-32-multilingual-v1.npy": 2.8,
+    "train_d61006e8__teks_en__clip-ViT-B-32.npy": 1.1,
+    "val_7064f53c__gambar__clip-ViT-B-32.npy": 1.9,
+    "val_7064f53c__teks_id__clip-ViT-B-32-multilingual-v1.npy": 0.2,
+    "val_7064f53c__teks_en__clip-ViT-B-32.npy": 0.2,
+    "val_7064f53c__teks_en__clip-ViT-B-32-multilingual-v1.npy": 0.2
+  },
+  "total_detik_notebook": 30.7
+}
