@@ -1,0 +1,46 @@
+split,seed,jalur,no,image_id,peran,kelompok,jenis_kasus,teks,kosinus,P,peringkat_t2g,skala
+train (bagian dev),0,V3 (ID),1,svl_143132036,benar,-,-,penjepit ungu di atas kue mangkok merah muda,0.22068548202514648,0.4662094249476897,7,20.0
+train (bagian dev),0,V3 (ID),1,svl_143132036,pengecoh_1,objek tunggal,atribut,penjepit ungu di atas kue mangkok hijau,0.16589154303073883,0.15582851862233577,41,20.0
+train (bagian dev),0,V3 (ID),1,svl_143132036,pengecoh_2,struktur,relasi,kue mangkok merah muda di atas penjepit ungu,0.2101934254169464,0.37796205642997455,8,20.0
+train (bagian dev),0,V3 (ID),2,svl_142113428,benar,-,-,penari berkostum biru di depan Candi Prambanan,0.15874993801116943,0.33387568537302675,4,20.0
+train (bagian dev),0,V3 (ID),2,svl_142113428,pengecoh_1,objek tunggal,penanda budaya,penari berkostum biru di depan Candi Borobudur,0.1735391765832901,0.44878929240836346,1,20.0
+train (bagian dev),0,V3 (ID),2,svl_142113428,pengecoh_2,struktur,relasi,Candi Prambanan di depan penari berkostum biru,0.13728350400924683,0.21733502221860979,5,20.0
+train (bagian dev),0,V3 (ID),3,svl_140084773,benar,-,-,penari Jawa dengan kemben hijau dan selendang merah muda,0.18563896417617798,0.3246635912982022,12,20.0
+train (bagian dev),0,V3 (ID),3,svl_140084773,pengecoh_1,objek tunggal,atribut,penari Jawa dengan kemben hijau dan selendang kuning,0.18746912479400635,0.3367674911172944,23,20.0
+train (bagian dev),0,V3 (ID),3,svl_140084773,pengecoh_2,struktur,relasi,penari Jawa dengan kemben merah muda dan selendang hijau,0.18773587048053741,0.3385689175845034,11,20.0
+train (bagian dev),0,V3 (ID),4,svl_142644547,benar,-,-,candi batu kuno dengan pengunjung di bawah langit mendung,0.20068711042404175,0.40790660133043194,21,20.0
+train (bagian dev),0,V3 (ID),4,svl_142644547,pengecoh_1,objek tunggal,atribut,candi batu kuno dengan pengunjung di bawah langit cerah,0.19070225954055786,0.334066879922671,24,20.0
+train (bagian dev),0,V3 (ID),4,svl_142644547,pengecoh_2,struktur,negasi,candi batu kuno tanpa pengunjung di bawah langit mendung,0.17778831720352173,0.2580265187468971,42,20.0
+train (bagian dev),0,V3 (ID),5,svl_146653585,benar,-,-,dua ondel-ondel Betawi besar dengan kacamata,0.028073450550436974,0.20174247052122768,1206,20.0
+train (bagian dev),0,V3 (ID),5,svl_146653585,pengecoh_1,objek tunggal,penanda budaya,dua ondel-ondel Bali besar dengan kacamata,0.08729332685470581,0.6594390251489075,123,20.0
+train (bagian dev),0,V3 (ID),5,svl_146653585,pengecoh_2,struktur,negasi,dua ondel-ondel Betawi besar tanpa kacamata,0.009382219053804874,0.13881850432986478,1647,20.0
+train (bagian dev),0,baseline M1 (ID),1,svl_143132036,benar,-,-,penjepit ungu di atas kue mangkok merah muda,0.2904720902442932,0.43538817461472445,2,20.0
+train (bagian dev),0,baseline M1 (ID),1,svl_143132036,pengecoh_1,objek tunggal,atribut,penjepit ungu di atas kue mangkok hijau,0.24782316386699677,0.18553795329011616,49,20.0
+train (bagian dev),0,baseline M1 (ID),1,svl_143132036,pengecoh_2,struktur,relasi,kue mangkok merah muda di atas penjepit ungu,0.2835467457771301,0.3790738720951593,2,20.0
+train (bagian dev),0,baseline M1 (ID),2,svl_142113428,benar,-,-,penari berkostum biru di depan Candi Prambanan,0.29454514384269714,0.295858117779492,13,20.0
+train (bagian dev),0,baseline M1 (ID),2,svl_142113428,pengecoh_1,objek tunggal,penanda budaya,penari berkostum biru di depan Candi Borobudur,0.3208126723766327,0.5003113368095483,1,20.0
+train (bagian dev),0,baseline M1 (ID),2,svl_142113428,pengecoh_2,struktur,relasi,Candi Prambanan di depan penari berkostum biru,0.27591559290885925,0.2038305454109597,20,20.0
+train (bagian dev),0,baseline M1 (ID),3,svl_140084773,benar,-,-,penari Jawa dengan kemben hijau dan selendang merah muda,0.29637354612350464,0.37171797798552064,63,20.0
+train (bagian dev),0,baseline M1 (ID),3,svl_140084773,pengecoh_1,objek tunggal,atribut,penari Jawa dengan kemben hijau dan selendang kuning,0.2842300534248352,0.29156576494744857,131,20.0
+train (bagian dev),0,baseline M1 (ID),3,svl_140084773,pengecoh_2,struktur,relasi,penari Jawa dengan kemben merah muda dan selendang hijau,0.291428804397583,0.3367162570670309,73,20.0
+train (bagian dev),0,baseline M1 (ID),4,svl_142644547,benar,-,-,candi batu kuno dengan pengunjung di bawah langit mendung,0.25120118260383606,0.36379462187499007,24,20.0
+train (bagian dev),0,baseline M1 (ID),4,svl_142644547,pengecoh_1,objek tunggal,atribut,candi batu kuno dengan pengunjung di bawah langit cerah,0.2396407425403595,0.28869786213966353,52,20.0
+train (bagian dev),0,baseline M1 (ID),4,svl_142644547,pengecoh_2,struktur,negasi,candi batu kuno tanpa pengunjung di bawah langit mendung,0.2489110231399536,0.34750751598534657,18,20.0
+train (bagian dev),0,baseline M1 (ID),5,svl_146653585,benar,-,-,dua ondel-ondel Betawi besar dengan kacamata,0.2086503803730011,0.26770085746847067,915,20.0
+train (bagian dev),0,baseline M1 (ID),5,svl_146653585,pengecoh_1,objek tunggal,penanda budaya,dua ondel-ondel Bali besar dengan kacamata,0.23135094344615936,0.4215259810647793,375,20.0
+train (bagian dev),0,baseline M1 (ID),5,svl_146653585,pengecoh_2,struktur,negasi,dua ondel-ondel Betawi besar tanpa kacamata,0.21611003577709198,0.31077316146675016,1339,20.0
+train (bagian dev),0,CLIP (EN),1,svl_143132036,benar,-,-,purple tongs on top of pink kue mangkok,0.2622722387313843,0.3262051835368936,43,20.0
+train (bagian dev),0,CLIP (EN),1,svl_143132036,pengecoh_1,objek tunggal,atribut,purple tongs on top of green kue mangkok,0.23360902070999146,0.18387611086251515,330,20.0
+train (bagian dev),0,CLIP (EN),1,svl_143132036,pengecoh_2,struktur,relasi,pink kue mangkok on top of purple tongs,0.28260788321495056,0.48991870560059114,12,20.0
+train (bagian dev),0,CLIP (EN),2,svl_142113428,benar,-,-,dancers in blue costumes in front of Prambanan Temple,0.3754758834838867,0.39546640899360314,1,20.0
+train (bagian dev),0,CLIP (EN),2,svl_142113428,pengecoh_1,objek tunggal,penanda budaya,dancers in blue costumes in front of Borobudur Temple,0.3497770428657532,0.23653330870983227,1,20.0
+train (bagian dev),0,CLIP (EN),2,svl_142113428,pengecoh_2,struktur,relasi,Prambanan Temple in front of dancers in blue costumes,0.3718767762184143,0.3680002822965645,1,20.0
+train (bagian dev),0,CLIP (EN),3,svl_140084773,benar,-,-,Javanese dancer with a green kemben and a pink shawl,0.32746484875679016,0.37991355819393074,4,20.0
+train (bagian dev),0,CLIP (EN),3,svl_140084773,pengecoh_1,objek tunggal,atribut,Javanese dancer with a green kemben and a yellow shawl,0.30868515372276306,0.26095548774129457,19,20.0
+train (bagian dev),0,CLIP (EN),3,svl_140084773,pengecoh_2,struktur,relasi,Javanese dancer with a pink kemben and a green shawl,0.3246520161628723,0.3591309540647748,4,20.0
+train (bagian dev),0,CLIP (EN),4,svl_142644547,benar,-,-,ancient stone temple with visitors under a cloudy sky,0.31265559792518616,0.35021392879228713,4,20.0
+train (bagian dev),0,CLIP (EN),4,svl_142644547,pengecoh_1,objek tunggal,atribut,ancient stone temple with visitors under a clear sky,0.27390143275260925,0.16133144112742925,9,20.0
+train (bagian dev),0,CLIP (EN),4,svl_142644547,pengecoh_2,struktur,negasi,ancient stone temple without visitors under a cloudy sky,0.3292907178401947,0.4884546300802835,1,20.0
+train (bagian dev),0,CLIP (EN),5,svl_146653585,benar,-,-,two large Betawi ondel-ondel with glasses,0.2731056213378906,0.3375585820535317,166,20.0
+train (bagian dev),0,CLIP (EN),5,svl_146653585,pengecoh_1,objek tunggal,penanda budaya,two large Balinese ondel-ondel with glasses,0.2812831997871399,0.3975380451922471,90,20.0
+train (bagian dev),0,CLIP (EN),5,svl_146653585,pengecoh_2,struktur,negasi,two large Betawi ondel-ondel without glasses,0.26098692417144775,0.26490337275422116,257,20.0
