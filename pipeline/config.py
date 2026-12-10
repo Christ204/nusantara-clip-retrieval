@@ -31,3 +31,10 @@ def atur_seed(seed: int = SEED) -> None:
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
+
+# --- M2 wak: adapter --- 
+SEEDS = (0, 1, 2, 3, 4)                 # S = 5
+DEV_PERSEN = 15                         # pilihan sendiri, bukan dari instruksi
+BATCH, MAKS_EPOCH, SABAR = 256, 300, 20
+N_BOOT = 2000
+KOL = ["R@1", "R@5", "R@10", "mAP@10"]
